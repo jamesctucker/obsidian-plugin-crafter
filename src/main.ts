@@ -18,14 +18,18 @@ export default class MyPlugin extends Plugin {
 		this.addSettingTab(new SampleSettingTab(this.app, this));
 	}
 
-	onunload() {}
+	onunload() {
+		// Clean up registered events, intervals, and DOM listeners here
+	}
 
 	async loadSettings() {
-		this.settings = Object.assign(
-			{},
-			DEFAULT_SETTINGS,
-			await this.loadData()
-		);
+		try {
+			const data = await this.loadData();
+			this.settings = Object.assign({}, DEFAULT_SETTINGS, data);
+		} catch (error) {
+			console.error("Failed to load settings, using defaults:", error);
+			this.settings = Object.assign({}, DEFAULT_SETTINGS);
+		}
 	}
 
 	async saveSettings() {

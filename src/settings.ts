@@ -11,6 +11,7 @@ export const DEFAULT_SETTINGS: MyPluginSettings = {
 
 export class SampleSettingTab extends PluginSettingTab {
 	plugin: MyPlugin;
+	private debounceTimers: Map<string, number> = new Map();
 
 	constructor(app: App, plugin: MyPlugin) {
 		super(app, plugin);
@@ -28,10 +29,22 @@ export class SampleSettingTab extends PluginSettingTab {
 			.addText((text) =>
 				text
 					.setValue(this.plugin.settings.exampleSetting)
-					.onChange(async (value) => {
-						this.plugin.settings.exampleSetting = value;
-						await this.plugin.saveSettings();
+					.onChange((value) => {
+						this.debounceSave("exampleSetting", value, 300);
 					})
 			);
+	}
+
+	private debounceSave(key: keyof MyPluginSettings, value: string, delay: number): void {
+		const existing = this.debounceTimers.get(key);
+		if (existing) {
+			window.clearTimeout(existing);
+		}
+		const timer = window.setTimeout(async () => {
+			this.plugin.settings[key] = value;
+			await this.plugin.saveSettings();
+			this.debounceTimers.delete(key);
+		}, delay);
+		this.debounceTimers.set(key, timer);
 	}
 }
