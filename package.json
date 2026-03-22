@@ -1,0 +1,30 @@
+{
+	"name": "obsidian-plugin-template",
+	"version": "0.0.1",
+	"description": "A template for building Obsidian plugins with OpenCode agent support",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"lint": "eslint .",
+		"bootstrap-skills": "bash scripts/bootstrap-skills.sh"
+	},
+	"keywords": ["obsidian", "obsidian-plugin", "template"],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"@typescript-eslint/eslint-plugin": "^8.35.1",
+		"@typescript-eslint/parser": "^8.35.1",
+		"esbuild": "^0.25.5",
+		"eslint": "^9.30.1",
+		"eslint-plugin-obsidianmd": "^0.1.9",
+		"globals": "^14.0.0",
+		"jiti": "^2.6.1",
+		"tslib": "^2.4.0",
+		"typescript": "^5.8.3"
+	},
+	"dependencies": {
+		"obsidian": "latest"
+	}
+}

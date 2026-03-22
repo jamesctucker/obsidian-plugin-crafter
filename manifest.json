@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-plugin-template",
+	"name": "Obsidian Plugin Template",
+	"version": "0.0.1",
+	"minAppVersion": "0.15.0",
+	"description": "A template for building Obsidian plugins with OpenCode agent support",
+	"author": "Your Name",
+	"authorUrl": "https://github.com/yourusername",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
