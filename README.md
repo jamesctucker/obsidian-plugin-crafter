@@ -1,4 +1,4 @@
-# Obsidian OpenCode Template
+# Obsidian Plugin Crafter
 
 A template for quickly building Obsidian plugins with OpenCode agent support.
 

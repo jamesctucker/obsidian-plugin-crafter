@@ -1,6 +1,6 @@
 {
-	"id": "obsidian-plugin-template",
-	"name": "Obsidian Plugin Template",
+	"id": "obsidian-plugin-crafter",
+	"name": "Obsidian Plugin Crafter",
 	"version": "0.0.1",
 	"minAppVersion": "0.15.0",
 	"description": "A template for building Obsidian plugins with OpenCode agent support",

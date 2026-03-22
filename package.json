@@ -1,5 +1,5 @@
 {
-	"name": "obsidian-plugin-template",
+	"name": "obsidian-plugin-crafter",
 	"version": "0.0.1",
 	"description": "A template for building Obsidian plugins with OpenCode agent support",
 	"main": "main.js",
