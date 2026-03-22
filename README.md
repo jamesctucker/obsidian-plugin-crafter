@@ -13,7 +13,19 @@ A template for quickly building Obsidian plugins with OpenCode agent support.
    ```bash
    npm run bootstrap-skills
    ```
-   Then restart OpenCode.
+   Then restart OpenCode. Available skills include:
+   - `superpowers/brainstorming` — Feature planning
+   - `superpowers/systematic-debugging` — Bug investigation
+   - `superpowers/test-driven-development` — TDD workflow
+   - `superpowers/writing-plans` — Implementation plans
+   - `superpowers/verification-before-completion` — Pre-commit checks
+   - `superpowers/requesting-code-review` — Code review workflow
+   - `superpowers/receiving-code-review` — Handling review feedback
+   - `skills-template/code-review` — General code quality
+   - `skills-template/security-best-practices` — Security guidance
+   - `agents/typescript-advanced-types` — Advanced TypeScript
+   - `anthropics/frontend-design` — UI design
+   - `impeccable/polish` — UI polish
 
 3. **Start development**
    ```bash

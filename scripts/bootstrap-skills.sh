@@ -4,6 +4,10 @@ set -e
 SKILLS_DIR=".opencode/skills"
 RECOMMENDED_SKILLS=(
 	"obra/superpowers"
+	"supercent-io/skills-template"
+	"wshobson/agents"
+	"anthropics/skills"
+	"pbakaus/impeccable"
 )
 
 echo "Bootstrapping OpenCode skills..."

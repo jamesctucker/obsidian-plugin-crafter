@@ -169,7 +169,7 @@ class MyModal extends Modal {
 ### In Development
 
 1. Run `npm run dev` to watch for changes
-2. Use **Hot Reload** plugin (or `obsidian-hot-reload`) for live updates
+2. Install the **Hot Reload** community plugin in Obsidian for live updates
 3. Check console output in Obsidian's developer console (View → Toggle Developer Tools)
 
 ### Common Issues
@@ -186,6 +186,25 @@ class MyModal extends Modal {
 4. Create versions.json for release compatibility
 5. Zip the plugin folder (excluding node_modules, .git, etc.)
 6. Submit to Obsidian community plugin list or distribute manually
+
+## Available Skills
+
+The following skills are available after running `npm run bootstrap-skills`:
+
+| Skill | Purpose |
+|-------|---------|
+| `superpowers/brainstorming` | Feature planning and requirements exploration |
+| `superpowers/systematic-debugging` | Bug investigation and root cause analysis |
+| `superpowers/test-driven-development` | TDD workflow for reliable code |
+| `superpowers/writing-plans` | Creating implementation plans |
+| `superpowers/verification-before-completion` | Pre-commit verification checks |
+| `superpowers/requesting-code-review` | Code review workflow |
+| `superpowers/receiving-code-review` | Handling code review feedback |
+| `skills-template/code-review` | General code quality review |
+| `skills-template/security-best-practices` | Security guidance |
+| `agents/typescript-advanced-types` | Advanced TypeScript patterns |
+| `anthropics/frontend-design` | UI design guidance |
+| `impeccable/polish` | UI polish and refinement |
 
 ## Useful Resources
 
